@@ -6,7 +6,7 @@ A two-player 2D artillery game written in C++ with OpenGL and GLUT.
 
 Fruits Vs Vegetables is my first ever game, written in C++ on Visual Studio 2019. It took exactly two weeks. The idea of the game is like the very famous game *cat vs dog*, but instead of a cat there is an apple and instead of a dog there is a carrot. The apple throws its seeds while the carrot throws its leaves, and the game ends when one of them loses all of its health.
 
-Everything on screen (characters, house, health bars, projectiles, menus) is drawn with immediate-mode OpenGL primitives; there are no sprite images.
+Everything on screen (the characters, a kitchen background with floor, fridge, cupboards and window, the health and power bars, the projectiles and the menus) is drawn with immediate-mode OpenGL primitives; there are no sprite images.
 
 ## Gameplay
 
@@ -14,7 +14,7 @@ Everything on screen (characters, house, health bars, projectiles, menus) is dra
 - **Two characters**: the Apple on the left and the Carrot on the right, each with its own health bar.
 - **Shooting**:
   1. Put the mouse on your character.
-  2. Press and hold the left mouse button to charge the throw.
+  2. Press and hold the left mouse button to charge the throw; a power bar shows the charge.
   3. Release the mouse button to shoot.
 - **Trajectories**: the charge level picks one of four cubic Bezier curves for the seed or leaf. Only a full charge carries the projectile all the way to the opponent and deals damage.
 - **Health**: every hit removes one third of the opponent's health bar, and short taunt messages appear under the characters.
